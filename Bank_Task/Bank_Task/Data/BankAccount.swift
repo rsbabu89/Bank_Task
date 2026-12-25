@@ -25,6 +25,14 @@ struct BankAccount: Identifiable, Equatable {
         self.maskedNumber = maskedNumber
         self.balance = balance
     }
+    
+    var formattedBalance: String {
+
+        self.balance.formatted(
+            .currency(code: "GBP")
+        )
+    }
+
 }
 
 extension BankAccount {

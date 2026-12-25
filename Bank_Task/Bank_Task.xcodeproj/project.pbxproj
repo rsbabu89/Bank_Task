@@ -29,9 +29,36 @@
 		98FA8EF930DCCF5A00A61027 /* Bank_TaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Bank_TaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		98C0223830DE513300ED7496 /* Exceptions for "Bank_Task" folder in "Bank_TaskTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/RootViewModel.swift,
+				Core/Networking/AppConstants.swift,
+				Presentation/Login/LoginView.swift,
+				Presentation/Login/LoginViewModel.swift,
+			);
+			target = 98FA8EEE30DCCF5A00A61027 /* Bank_TaskTests */;
+		};
+		98C0223930DE513300ED7496 /* Exceptions for "Bank_Task" folder in "Bank_TaskUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/RootViewModel.swift,
+				Core/Networking/AppConstants.swift,
+				Presentation/Login/LoginView.swift,
+				Presentation/Login/LoginViewModel.swift,
+			);
+			target = 98FA8EF830DCCF5A00A61027 /* Bank_TaskUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		98FA8EE430DCCF5700A61027 /* Bank_Task */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				98C0223830DE513300ED7496 /* Exceptions for "Bank_Task" folder in "Bank_TaskTests" target */,
+				98C0223930DE513300ED7496 /* Exceptions for "Bank_Task" folder in "Bank_TaskUITests" target */,
+			);
 			path = Bank_Task;
 			sourceTree = "<group>";
 		};
@@ -376,6 +403,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -407,6 +435,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

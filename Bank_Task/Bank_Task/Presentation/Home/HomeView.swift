@@ -21,18 +21,23 @@ struct HomeView: View {
 
                     customerSection
 
-                    Text("Your Accounts")
+                    Text(AppConstants.homeAccounts)
                         .font(.title2)
                         .fontWeight(.bold)
 
                     ForEach(viewModel.accounts) { account in
-
-                        AccountCardView(account: account)
+                    
+                        NavigationLink {
+                            AccountDetailView(account: account)
+                        } label: {
+                            AccountCardView(account: account)
+                        }
+                        
                     }
                 }
                 .padding()
             }
-            .navigationTitle("Home")
+            .navigationTitle(AppConstants.homeTitle)
             .refreshable {
 
                 await viewModel.loadCustomer(
@@ -53,7 +58,7 @@ struct HomeView: View {
 
         case .idle, .loading:
 
-            ProgressView("Loading customer information...")
+            ProgressView(AppConstants.homeloadDesc)
                 .frame(maxWidth: .infinity)
                 .padding()
 
@@ -79,18 +84,18 @@ struct HomeView: View {
 
             VStack(spacing: 12) {
 
-                Image(systemName: "wifi.exclamationmark")
+                Image(systemName: AppConstants.homeNetworkImage)
                     .font(.largeTitle)
                     .foregroundStyle(.red)
 
-                Text("Unable to load customer")
+                Text(AppConstants.homeLoadIssue)
                     .font(.headline)
 
                 Text(message)
                     .font(.caption)
                     .multilineTextAlignment(.center)
 
-                Button("Retry") {
+                Button(AppConstants.homeBtnRetryTitle) {
 
                     Task {
 

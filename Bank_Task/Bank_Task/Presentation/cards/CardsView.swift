@@ -15,13 +15,13 @@ struct CardsView: View {
         NavigationStack {
 
             ContentUnavailableView(
-                "Cards",
-                systemImage: "creditcard",
+                AppConstants.cardViewTitle,
+                systemImage: AppConstants.cardViewImage,
                 description: Text(
-                    "Card management is coming soon."
+                    AppConstants.cardViewDesc
                 )
             )
-            .navigationTitle("Cards")
+            .navigationTitle(AppConstants.cardViewTitle)
         }
     }
 }

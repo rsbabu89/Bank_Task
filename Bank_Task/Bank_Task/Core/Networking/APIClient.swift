@@ -10,24 +10,27 @@ import Foundation
 protocol APIClient {
 
     func get<T: Decodable>(
-        url: URL
+        _ endpoint: Endpoint
     ) async throws -> T
 }
 
 enum APIError: LocalizedError {
 
+    case invalidURL
     case invalidResponse
     case invalidStatusCode(Int)
 
     var errorDescription: String? {
 
         switch self {
-
+        case .invalidURL:
+            return AppConstants.invalidUrl
+            
         case .invalidResponse:
-            return "Invalid server response."
+            return AppConstants.invalidResponse
 
         case .invalidStatusCode(let code):
-            return "Server returned error \(code)."
+            return "\(AppConstants.invalidStatus) \(code)."
         }
     }
 }
@@ -41,11 +44,18 @@ final class URLSessionAPIClient: APIClient {
     }
 
     func get<T: Decodable>(
-        url: URL
+        _ endpoint: Endpoint
     ) async throws -> T {
+        
+        guard let url = URL(string: endpoint.baseUrl + endpoint.path) else {
+            throw APIError.invalidURL
+        }
+        
+        var request = URLRequest(url: url)
+        request.httpMethod = endpoint.method.rawValue
 
         let (data, response) = try await session.data(
-            from: url
+            for: request
         )
 
         guard let httpResponse = response as? HTTPURLResponse else {

@@ -43,40 +43,12 @@ struct RootView: View {
         )
         .task {
             try? await Task.sleep(for: .seconds(2))
-            root.changeScreen(screen: .signedIn)
+            root.setRoot(screen: .signedIn)
         }
         
     }
 }
 
-struct SplashView: View {
-
-    var body: some View {
-
-        ZStack {
-
-            Color.blue
-                .ignoresSafeArea()
-
-            VStack(spacing: 20) {
-
-                Image(systemName: "building.columns.fill")
-                    .font(.system(size: 80))
-                    .foregroundStyle(.white)
-
-                Text("My Bank")
-                    .font(.largeTitle)
-                    .fontWeight(.bold)
-                    .foregroundStyle(.white)
-
-                ProgressView()
-                    .tint(.white)
-            }
-            .accessibilityElement(children: .combine)
-            .accessibilityLabel("My Bank")
-        }
-    }
-}
 
 //#Preview {
 //    RootView(root: RootViewModel())

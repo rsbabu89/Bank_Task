@@ -14,7 +14,7 @@ final class RootViewModel {
     
     private(set) var phase: Phase = .launching
     
-    func changeScreen(screen: Phase){
+    func setRoot(screen: Phase){
         switch screen {
         case .launching:
             phase = .launching

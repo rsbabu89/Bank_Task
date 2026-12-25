@@ -12,7 +12,7 @@ enum CustomerError: LocalizedError {
     case noCustomerFound
 
     var errorDescription: String? {
-        "No customer information was found."
+        AppConstants.errorDesc
     }
 }
 
@@ -26,13 +26,7 @@ final class CustomerRepositoryImpl: CustomerRepository {
 
     func fetchCustomer() async throws -> Customer {
 
-        let url = URL(
-            string: "https://jsonplaceholder.typicode.com/users"
-        )!
-
-        let customers: [Customer] = try await apiClient.get(
-            url: url
-        )
+        let customers: [Customer] = try await apiClient.get(UsersEndpoint.users)
 
         guard let customer = customers.first else {
             throw CustomerError.noCustomerFound

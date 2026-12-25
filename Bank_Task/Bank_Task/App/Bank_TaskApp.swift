@@ -12,6 +12,9 @@ struct Bank_TaskApp: App {
     
     private let rootVM:RootViewModel
     
+    @AppStorage("isDarkMode")
+        private var isDarkMode = false
+    
     init() {
         self.rootVM = RootViewModel()
     }
@@ -19,6 +22,9 @@ struct Bank_TaskApp: App {
     var body: some Scene {
         WindowGroup {
             RootView(root: self.rootVM)
+                .preferredColorScheme(
+                isDarkMode ? .dark : .light
+            )
         }
     }
 }

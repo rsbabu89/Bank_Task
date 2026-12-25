@@ -8,65 +8,65 @@
 import SwiftUI
 
 struct MainTabView: View {
-
+    
     @StateObject private var homeViewModel: HomeViewModel
-
+    
     @ObservedObject var session: AppSession
-
+    
     init(
         repository: any CustomerRepository,
         session: AppSession
     ) {
-
+        
         self.session = session
-
+        
         _homeViewModel = StateObject(
             wrappedValue: HomeViewModel(
                 repository: repository
             )
         )
     }
-
+    
     var body: some View {
-
+        
         TabView {
-
+            
             HomeView(viewModel: homeViewModel)
                 .tabItem {
-
+                    
                     Label(
-                        "Home",
-                        systemImage: "house.fill"
+                        AppConstants.tabTitle1,
+                        systemImage: AppConstants.tabImage1
                     )
                 }
-
+            
             PaymentsView()
                 .tabItem {
-
+                    
                     Label(
-                        "Payments",
-                        systemImage: "arrow.left.arrow.right"
+                        AppConstants.tabTitle2,
+                        systemImage: AppConstants.tabImage2
                     )
                 }
-
+            
             CardsView()
                 .tabItem {
-
+                    
                     Label(
-                        "Cards",
-                        systemImage: "creditcard.fill"
+                        AppConstants.tabTitle3,
+                        systemImage: AppConstants.tabImage3
                     )
                 }
-
+            
             ProfileView(
                 homeViewModel: homeViewModel,
                 session: session
             )
             .tabItem {
-
+                
                 Label(
-                    "Profile",
-                    systemImage: "person.fill"
+                    AppConstants.tabTitle4,
+                    systemImage: AppConstants.tabImage4
                 )
             }
         }

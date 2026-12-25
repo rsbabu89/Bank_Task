@@ -8,59 +8,66 @@
 import SwiftUI
 
 struct ProfileView: View {
-
+    
     @ObservedObject var homeViewModel: HomeViewModel
-
+    
     @ObservedObject var session: AppSession
+    
+    @AppStorage("isDarkMode")
+        private var isDarkMode = false
 
+    
     var body: some View {
-
+        
         NavigationStack {
-
+            
             Form {
-
-                Section("Customer Information") {
-
+                
+                Section(AppConstants.profileSection) {
+                    
                     if let customer = homeViewModel.customer {
-
+                        
                         LabeledContent(
-                            "Name",
+                            AppConstants.profileNameLbl,
                             value: customer.name
                         )
-
+                        
                         LabeledContent(
-                            "Username",
+                            AppConstants.profileUserNameLbl,
                             value: customer.username
                         )
-
+                        
                         LabeledContent(
-                            "Email",
+                            AppConstants.profileEmailLbl,
                             value: customer.email
                         )
-
+                        
                     } else {
-
-                        Text("Customer information unavailable")
+                        
+                        Text(AppConstants.profileErrInfo)
                             .foregroundStyle(.secondary)
                     }
                 }
-
+                
                 Section {
-
+                    
+                    Toggle("Dark Mode", isOn: $isDarkMode)
+                    
                     Button(role: .destructive) {
-
+                        
                         session.logout()
-
+                        
                     } label: {
-
+                        
                         Label(
-                            "Logout",
-                            systemImage: "rectangle.portrait.and.arrow.right"
+                            AppConstants.profileLogout,
+                            systemImage: AppConstants.profileImage
                         )
                     }
+                    
                 }
             }
-            .navigationTitle("Profile")
+            .navigationTitle(AppConstants.profileTitle)
         }
     }
 }

@@ -12,6 +12,9 @@ struct LoginView: View {
     
     @StateObject private var viewModel: LoginViewModel
     
+    @AppStorage("isDarkMode")
+        private var isDarkMode = false
+    
     init(session: AppSession) {
         
         _viewModel = StateObject(
@@ -27,22 +30,22 @@ struct LoginView: View {
                 
                 Spacer()
                 
-                Image(systemName: "building.columns.fill")
+                Image(systemName: AppConstants.loginImage)
                     .font(.system(size: 65))
                     .foregroundStyle(.blue)
                 
-                Text("My Bank")
+                Text(AppConstants.loginText)
                     .font(.largeTitle)
                     .fontWeight(.bold)
                 
-                Text("Welcome back")
+                Text(AppConstants.loginGreet)
                     .font(.title3)
                     .foregroundStyle(.secondary)
                 
                 VStack(spacing: 16) {
                     
                     TextField(
-                        "Username",
+                        AppConstants.loginUsernamePH,
                         text: $viewModel.username
                     )
                     .textContentType(.username)
@@ -53,7 +56,7 @@ struct LoginView: View {
                     Divider()
                     
                     SecureField(
-                        "Password",
+                        AppConstants.loginPasswordPH,
                         text: $viewModel.password
                     )
                     .textContentType(.password)
@@ -78,7 +81,7 @@ struct LoginView: View {
                     
                 } label: {
                     
-                    Text("Login")
+                    Text(AppConstants.loginBtnTitle)
                         .bold()
                         .frame(maxWidth: .infinity)
                         .padding()

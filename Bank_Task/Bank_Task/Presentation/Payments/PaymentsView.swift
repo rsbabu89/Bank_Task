@@ -8,19 +8,19 @@
 import SwiftUI
 
 struct PaymentsView: View {
-
+    
     var body: some View {
-
+        
         NavigationStack {
-
+            
             ContentUnavailableView(
-                "Payments",
-                systemImage: "arrow.left.arrow.right",
+                AppConstants.paymentTitle,
+                systemImage: AppConstants.paymentImage,
                 description: Text(
-                    "Payment services are coming soon."
+                    AppConstants.paymentDesc
                 )
             )
-            .navigationTitle("Payments")
+            .navigationTitle(AppConstants.paymentTitle)
         }
     }
 }
