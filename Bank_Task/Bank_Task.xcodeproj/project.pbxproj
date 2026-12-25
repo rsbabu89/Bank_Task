@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		98FA8EF030DCCF5A00A61027 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98FA8EDA30DCCF5700A61027 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98FA8EE130DCCF5700A61027;
+			remoteInfo = Bank_Task;
+		};
+		98FA8EFA30DCCF5A00A61027 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98FA8EDA30DCCF5700A61027 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98FA8EE130DCCF5700A61027;
+			remoteInfo = Bank_Task;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		98FA8EE230DCCF5700A61027 /* Bank_Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bank_Task.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		98FA8EEF30DCCF5A00A61027 /* Bank_TaskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Bank_TaskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		98FA8EF930DCCF5A00A61027 /* Bank_TaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Bank_TaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		98FA8EE430DCCF5700A61027 /* Bank_Task */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Bank_Task;
+			sourceTree = "<group>";
+		};
+		98FA8EF230DCCF5A00A61027 /* Bank_TaskTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Bank_TaskTests;
+			sourceTree = "<group>";
+		};
+		98FA8EFC30DCCF5A00A61027 /* Bank_TaskUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Bank_TaskUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		98FA8EDF30DCCF5700A61027 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		98FA8EEC30DCCF5A00A61027 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		98FA8EF630DCCF5A00A61027 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		98FA8ED930DCCF5700A61027 = {
+			isa = PBXGroup;
+			children = (
+				98FA8EE430DCCF5700A61027 /* Bank_Task */,
+				98FA8EF230DCCF5A00A61027 /* Bank_TaskTests */,
+				98FA8EFC30DCCF5A00A61027 /* Bank_TaskUITests */,
+				98FA8EE330DCCF5700A61027 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		98FA8EE330DCCF5700A61027 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				98FA8EE230DCCF5700A61027 /* Bank_Task.app */,
+				98FA8EEF30DCCF5A00A61027 /* Bank_TaskTests.xctest */,
+				98FA8EF930DCCF5A00A61027 /* Bank_TaskUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		98FA8EE130DCCF5700A61027 /* Bank_Task */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98FA8F0130DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_Task" */;
+			buildPhases = (
+				98FA8EDE30DCCF5700A61027 /* Sources */,
+				98FA8EDF30DCCF5700A61027 /* Frameworks */,
+				98FA8EE030DCCF5700A61027 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				98FA8EE430DCCF5700A61027 /* Bank_Task */,
+			);
+			name = Bank_Task;
+			productName = Bank_Task;
+			productReference = 98FA8EE230DCCF5700A61027 /* Bank_Task.app */;
+			productType = "com.apple.product-type.application";
+		};
+		98FA8EEE30DCCF5A00A61027 /* Bank_TaskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98FA8F0430DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_TaskTests" */;
+			buildPhases = (
+				98FA8EEB30DCCF5A00A61027 /* Sources */,
+				98FA8EEC30DCCF5A00A61027 /* Frameworks */,
+				98FA8EED30DCCF5A00A61027 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98FA8EF130DCCF5A00A61027 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				98FA8EF230DCCF5A00A61027 /* Bank_TaskTests */,
+			);
+			name = Bank_TaskTests;
+			productName = Bank_TaskTests;
+			productReference = 98FA8EEF30DCCF5A00A61027 /* Bank_TaskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		98FA8EF830DCCF5A00A61027 /* Bank_TaskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98FA8F0730DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_TaskUITests" */;
+			buildPhases = (
+				98FA8EF530DCCF5A00A61027 /* Sources */,
+				98FA8EF630DCCF5A00A61027 /* Frameworks */,
+				98FA8EF730DCCF5A00A61027 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98FA8EFB30DCCF5A00A61027 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				98FA8EFC30DCCF5A00A61027 /* Bank_TaskUITests */,
+			);
+			name = Bank_TaskUITests;
+			productName = Bank_TaskUITests;
+			productReference = 98FA8EF930DCCF5A00A61027 /* Bank_TaskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98FA8EDA30DCCF5700A61027 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					98FA8EE130DCCF5700A61027 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					98FA8EEE30DCCF5A00A61027 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 98FA8EE130DCCF5700A61027;
+					};
+					98FA8EF830DCCF5A00A61027 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 98FA8EE130DCCF5700A61027;
+					};
+				};
+			};
+			buildConfigurationList = 98FA8EDD30DCCF5700A61027 /* Build configuration list for PBXProject "Bank_Task" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 98FA8ED930DCCF5700A61027;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 98FA8EE330DCCF5700A61027 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				98FA8EE130DCCF5700A61027 /* Bank_Task */,
+				98FA8EEE30DCCF5A00A61027 /* Bank_TaskTests */,
+				98FA8EF830DCCF5A00A61027 /* Bank_TaskUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		98FA8EE030DCCF5700A61027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		98FA8EED30DCCF5A00A61027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		98FA8EF730DCCF5A00A61027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		98FA8EDE30DCCF5700A61027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		98FA8EEB30DCCF5A00A61027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		98FA8EF530DCCF5A00A61027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		98FA8EF130DCCF5A00A61027 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98FA8EE130DCCF5700A61027 /* Bank_Task */;
+			targetProxy = 98FA8EF030DCCF5A00A61027 /* PBXContainerItemProxy */;
+		};
+		98FA8EFB30DCCF5A00A61027 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98FA8EE130DCCF5700A61027 /* Bank_Task */;
+			targetProxy = 98FA8EFA30DCCF5A00A61027 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		98FA8EFF30DCCF5A00A61027 /* Debug configuration for PBXProject "Bank_Task" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		98FA8F0030DCCF5A00A61027 /* Release configuration for PBXProject "Bank_Task" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		98FA8F0230DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_Task" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-Task";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		98FA8F0330DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_Task" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-Task";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		98FA8F0530DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_TaskTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-TaskTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bank_Task.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bank_Task";
+			};
+			name = Debug;
+		};
+		98FA8F0630DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_TaskTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-TaskTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bank_Task.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bank_Task";
+			};
+			name = Release;
+		};
+		98FA8F0830DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_TaskUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-TaskUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bank_Task;
+			};
+			name = Debug;
+		};
+		98FA8F0930DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_TaskUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SunShine.Bank-TaskUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bank_Task;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		98FA8EDD30DCCF5700A61027 /* Build configuration list for PBXProject "Bank_Task" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98FA8EFF30DCCF5A00A61027 /* Debug configuration for PBXProject "Bank_Task" */,
+				98FA8F0030DCCF5A00A61027 /* Release configuration for PBXProject "Bank_Task" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		98FA8F0130DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_Task" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98FA8F0230DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_Task" */,
+				98FA8F0330DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_Task" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		98FA8F0430DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_TaskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98FA8F0530DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_TaskTests" */,
+				98FA8F0630DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_TaskTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		98FA8F0730DCCF5A00A61027 /* Build configuration list for PBXNativeTarget "Bank_TaskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98FA8F0830DCCF5A00A61027 /* Debug configuration for PBXNativeTarget "Bank_TaskUITests" */,
+				98FA8F0930DCCF5A00A61027 /* Release configuration for PBXNativeTarget "Bank_TaskUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98FA8EDA30DCCF5700A61027 /* Project object */;
+	validationLevel = 1;
+}
