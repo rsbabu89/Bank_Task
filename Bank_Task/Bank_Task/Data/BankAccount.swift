@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct BankAccount: Identifiable, Equatable {
+struct BankAccount: Identifiable, Equatable , Hashable{
 
     let id: UUID
     let type: String

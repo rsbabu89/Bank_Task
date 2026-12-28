@@ -10,10 +10,13 @@ import SwiftUI
 struct HomeView: View {
 
     @ObservedObject var viewModel: HomeViewModel
+    
+    @State private var path = NavigationPath()
+    
 
     var body: some View {
 
-        NavigationStack {
+        NavigationStack(path: $path) {
 
             ScrollView {
 
@@ -27,17 +30,20 @@ struct HomeView: View {
 
                     ForEach(viewModel.accounts) { account in
                     
-                        NavigationLink {
-                            AccountDetailView(account: account)
+                        Button {
+                            path.append(account)
                         } label: {
                             AccountCardView(account: account)
                         }
-                        
+                           
                     }
                 }
                 .padding()
             }
             .navigationTitle(AppConstants.homeTitle)
+            .navigationDestination(for: BankAccount.self, destination: { account in
+                AccountDetailView(account: account)
+            })
             .refreshable {
 
                 await viewModel.loadCustomer(
