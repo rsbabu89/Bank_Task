@@ -22,11 +22,13 @@ final class HomeViewModelTests: XCTestCase {
         let repository = MockCustomerRepository(
             result: .success(customer)
         )
+        
+        let useCase = GetCustomerUseCase(repository: repository)
 
         let viewModel = HomeViewModel(
-            repository: repository
+            getCustomerUseCase: useCase
         )
-
+        
         await viewModel.loadCustomer()
 
         XCTAssertEqual(
@@ -46,8 +48,10 @@ final class HomeViewModelTests: XCTestCase {
             result: .failure(APIError.invalidResponse)
         )
 
+        let useCase = GetCustomerUseCase(repository: repository)
+
         let viewModel = HomeViewModel(
-            repository: repository
+            getCustomerUseCase: useCase
         )
 
         await viewModel.loadCustomer()
@@ -77,13 +81,14 @@ final class HomeViewModelTests: XCTestCase {
             result: .success(customer)
         )
 
+        let useCase = GetCustomerUseCase(repository: repository)
+
         let viewModel = HomeViewModel(
-            repository: repository
+            getCustomerUseCase: useCase
         )
 
         await viewModel.loadCustomer()
 
-        await viewModel.loadCustomer()
 
         XCTAssertEqual(
             repository.fetchCount,

@@ -23,10 +23,10 @@ final class HomeViewModel: ObservableObject {
 
     let accounts = BankAccount.samples
 
-    private let repository: any CustomerRepository
+    private let getCustomerUseCase: any GetCustomerUseCaseProtocol
 
-    init(repository: any CustomerRepository) {
-        self.repository = repository
+    init(getCustomerUseCase: any GetCustomerUseCaseProtocol) {
+        self.getCustomerUseCase = getCustomerUseCase
     }
 
     func loadCustomer(forceRefresh: Bool = false) async {
@@ -42,7 +42,7 @@ final class HomeViewModel: ObservableObject {
 
         do {
 
-            let customer = try await repository.fetchCustomer()
+            let customer = try await getCustomerUseCase.execute()
 
             state = .loaded(customer)
 

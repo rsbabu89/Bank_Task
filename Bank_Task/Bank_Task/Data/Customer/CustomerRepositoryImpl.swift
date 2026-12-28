@@ -26,7 +26,11 @@ final class CustomerRepositoryImpl: CustomerRepository {
 
     func fetchCustomer() async throws -> Customer {
 
-        let customers: [Customer] = try await apiClient.get(UsersEndpoint.users)
+        let customersDto: [CustomerDTO] = try await apiClient.get(UsersEndpoint.users)
+        
+        let customers = customersDto.map {
+            $0.toDomain()
+        }
 
         guard let customer = customers.first else {
             throw CustomerError.noCustomerFound

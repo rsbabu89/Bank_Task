@@ -32,7 +32,7 @@ struct RootView: View {
                 LoginView(session: session)
             case .main:
                 MainTabView(
-                    repository: container.customerRepository,
+                    cutomerUseCase: container.customerUsecase,
                     session: session
                 )
             }
@@ -50,7 +50,7 @@ struct RootView: View {
 }
 
 
-//#Preview {
-//    RootView(root: RootViewModel())
-//}
+#Preview {
+    RootView(root: RootViewModel())
+}
 

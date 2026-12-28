@@ -14,7 +14,7 @@ struct MainTabView: View {
     @ObservedObject var session: AppSession
     
     init(
-        repository: any CustomerRepository,
+        cutomerUseCase: any GetCustomerUseCaseProtocol,
         session: AppSession
     ) {
         
@@ -22,7 +22,7 @@ struct MainTabView: View {
         
         _homeViewModel = StateObject(
             wrappedValue: HomeViewModel(
-                repository: repository
+                getCustomerUseCase: cutomerUseCase
             )
         )
     }

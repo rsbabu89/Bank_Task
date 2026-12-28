@@ -2,12 +2,12 @@
 //  Customer.swift
 //  Bank_Task
 //
-//  Created by Suresh Babu Rajendran on 24/12/26.
+//  Created by Suresh Babu Rajendran on 28/12/26.
 //
 
 import Foundation
 
-struct Customer: Codable, Identifiable, Equatable {
+struct Customer: Identifiable, Equatable {
 
     let id: Int
     let name: String

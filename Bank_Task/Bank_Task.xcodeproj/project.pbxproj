@@ -24,6 +24,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		98C0224C30E1DB1C00ED7496 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		98FA8EE230DCCF5700A61027 /* Bank_Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bank_Task.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		98FA8EEF30DCCF5A00A61027 /* Bank_TaskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Bank_TaskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		98FA8EF930DCCF5A00A61027 /* Bank_TaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Bank_TaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -99,6 +100,7 @@
 				98FA8EE430DCCF5700A61027 /* Bank_Task */,
 				98FA8EF230DCCF5A00A61027 /* Bank_TaskTests */,
 				98FA8EFC30DCCF5A00A61027 /* Bank_TaskUITests */,
+				98C0224C30E1DB1C00ED7496 /* README.md */,
 				98FA8EE330DCCF5700A61027 /* Products */,
 			);
 			sourceTree = "<group>";

@@ -13,6 +13,8 @@ final class AppContainer {
     let session: AppSession
 
     let customerRepository: any CustomerRepository
+    
+    let customerUsecase: any GetCustomerUseCaseProtocol
 
     init(root: RootViewModel) {
 
@@ -23,5 +25,8 @@ final class AppContainer {
         customerRepository = CustomerRepositoryImpl(
             apiClient: apiClient
         )
+        
+        customerUsecase = GetCustomerUseCase(repository: customerRepository)
+        
     }
 }
